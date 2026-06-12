@@ -1,0 +1,12 @@
+# 敏感資訊
+.env
+
+# 依賴套件
+node_modules/
+
+# macOS
+.DS_Store
+
+# 本機 Claude Code 設定（含絕對路徑）
+.claude/
+.mcp.json
