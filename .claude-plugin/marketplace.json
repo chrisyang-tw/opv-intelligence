@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "opv-intelligence",
+  "description": "OpView 輿情分析工具集",
+  "owner": {
+    "name": "chrisyang-tw",
+    "email": "chrisyang@eland.com.tw"
+  },
+  "plugins": [
+    {
+      "name": "opv-intelligence",
+      "source": "./",
+      "description": "OpView 輿情分析工具集，提供關鍵字趨勢、情緒分析、KOL 影響力等 14 項分析功能",
+      "version": "1.0.0",
+      "author": {
+        "name": "chrisyang-tw"
+      },
+      "keywords": ["opview", "輿情分析", "mcp", "taiwan"],
+      "category": "data-analysis"
+    }
+  ]
+}

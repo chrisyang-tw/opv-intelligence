@@ -1,0 +1,14 @@
+{
+  "name": "opv-intelligence",
+  "description": "OpView 輿情分析工具集，提供關鍵字趨勢、情緒分析、KOL 影響力等 14 項分析功能",
+  "version": "1.0.0",
+  "mcpServers": {
+    "opview-intelligence": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"],
+      "env": {
+        "OPVIEW_TOKEN": "${OPVIEW_TOKEN}"
+      }
+    }
+  }
+}
